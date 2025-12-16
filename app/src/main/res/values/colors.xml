@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary Color Palette - Professional Blue Theme -->
+    <color name="primary_dark_green">#0C830C</color>
+    <color name="primary_very_dark">#0F172A</color>
+    <color name="primary_green">#3CFF43</color>
+    <color name="primary_light_green">#6DFF71</color>
+    <color name="secondary_green">#1FB625</color>
+    <color name="accent_green">#4CAF50</color>
+    <color name="light_green_bg">#EFF6FF</color>
+
+    <!-- Neutral Colors -->
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="gray_light">#F3F4F6</color>
+    <color name="gray_medium">#9CA3AF</color>
+    <color name="gray_dark">#374151</color>
+    <color name="gray_darker">#1F2937</color>
+
+    <!-- Background Colors -->
+    <color name="background_white">#FFFFFF</color>
+    <color name="background_light">#F9FAFB</color>
+    <color name="card_background">#FFFFFF</color>
+
+    <!-- Button States -->
+    <color name="button_primary">#1B811F</color>
+    <color name="button_primary_pressed">#1ADB22</color>
+    <color name="button_disabled">#DBEAFE</color>
+
+    <!-- Status Colors -->
+    <color name="success_green">#10B981</color>
+    <color name="error_red">#EF4444</color>
+    <color name="warning_yellow">#F59E0B</color>
+
+    <!-- Text Colors -->
+    <color name="text_primary">#111827</color>
+    <color name="text_secondary">#6B7280</color>
+    <color name="text_hint">#9CA3AF</color>
+
+    <!-- Border Colors -->
+    <color name="border_light">#E5E7EB</color>
+    <color name="border_medium">#D1D5DB</color>
+
+    <!-- Material Design defaults -->
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#673AB7</color>
+    <color name="purple_700">#02A009</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+</resources>

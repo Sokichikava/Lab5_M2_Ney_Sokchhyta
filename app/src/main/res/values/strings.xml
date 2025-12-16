@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- ... other strings ... -->
+    <string name="total_expenses_label">Total Expenses</string>
+    <string name="latest_expense_label">Latest Expense</string>
+
+    <!-- App Name -->
+    <string name="app_name">Expense Tracker</string>
+    <string name="app_logo_description">Application Logo</string>
+
+    <!-- Bottom Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_add_expense">Add Expense</string>
+    <string name="nav_expense_list">Expense List</string>
+
+    <!-- Home Fragment -->
+    <string name="home_title">Expense Summary</string>
+    <string name="home_total_expenses">Total Expenses: $1,250.00</string>
+    <string name="home_latest_expense">Latest: Grocery Shopping - $85.50</string>
+    <string name="home_this_month">This Month</string>
+    <string name="home_last_updated">Last Updated: Today</string>
+
+    <!-- Add Expense Fragment -->
+    <string name="add_expense_title">Add New Expense</string>
+    <string name="label_amount">Amount</string>
+    <string name="hint_amount">Enter amount</string>
+    <string name="label_currency">Currency</string>
+    <string name="label_category">Category</string>
+    <string name="label_date">Date</string>
+    <string name="hint_date">YYYY-MM-DD</string>
+    <string name="label_remark">Remark</string>
+    <string name="hint_remark">Enter remark</string>
+    <string name="btn_add_expense">Add Expense</string>
+    <string name="btn_save">Save</string>
+
+    <!-- Expense List Fragment -->
+    <string name="expense_list_title">All Expenses</string>
+    <string name="no_expenses">No expenses found</string>
+
+    <!-- Expense Item -->
+    <string name="category_label">Category: %1$s</string>
+    <string name="date_label">Date: %1$s</string>
+    <string name="remark_label">Remark: %1$s</string>
+    <string name="amount_format">$%1$.2f %2$s</string>
+
+    <!-- Detail Expense Activity -->
+    <string name="detail_title">Expense Details</string>
+    <string name="detail_amount">Amount: $%1$.2f</string>
+    <string name="detail_currency">Currency: %1$s</string>
+    <string name="detail_date">Date: %1$s</string>
+    <string name="detail_category">Category: %1$s</string>
+    <string name="detail_remark">Remark: %1$s</string>
+
+    <!-- Currency Array -->
+    <string-array name="currencies">
+        <item>USD</item>
+        <item>EUR</item>
+        <item>GBP</item>
+        <item>KHR</item>
+        <item>JPY</item>
+    </string-array>
+
+    <!-- Category Array -->
+    <string-array name="categories">
+        <item>Food</item>
+        <item>Transport</item>
+        <item>Shopping</item>
+        <item>Bills</item>
+        <item>Entertainment</item>
+        <item>Grocery</item>
+        <item>Dining</item>
+        <item>Other</item>
+    </string-array>
+</resources>
